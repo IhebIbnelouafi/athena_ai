@@ -199,8 +199,6 @@ athena_ai/
 
 Cybersecurity Engineer
 
-- GitHub: [@IhebIbnelouafi](https://github.com/IhebIbnelouafi)
-
 ---
 
 ## 📌 Project
