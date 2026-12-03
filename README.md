@@ -199,10 +199,9 @@ athena_ai/
 
 **Iheb Ibnelouafi**
 
-Cybersecurity & IT Systems
+Cybersecurity Engineer
 
 - GitHub: [@IhebIbnelouafi](https://github.com/IhebIbnelouafi)
-- Portfolio: [Personal Portfolio](https://iheb-ibnelouafi-portofolio.vercel.app/)
 
 ---
 
@@ -210,5 +209,5 @@ Cybersecurity & IT Systems
 
 Athena AI — AI-assisted cybersecurity and phishing detection.
 
-**Built with Python, React, FastAPI and Artificial Intelligence.**# athena_ai
+**Built with Python, React, FastAPI .**# athena_ai
 Phishing dectection using ai
