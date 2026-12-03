@@ -181,9 +181,7 @@ athena_ai/
 └── README.md
 ```
 
-*Adapt the structure to match the actual repository.*
 
----
 
 ## 🔐 Security Considerations
 
