@@ -1,8 +1,44 @@
+
+# Python virtual environment
 backend/venv/
+venv/
+
+# Python cache
 __pycache__/
+*.py[cod]
+
+# Environment variables and secrets
 .env
-node_modules/backend/athena.db
-backend/chroma_db/
-backend/.pytest_cache/
-frontend/dist/
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Node.js dependencies
+node_modules/
+frontend/node_modules/
+
+# Local database
 backend/athena.db
+*.sqlite
+*.sqlite3
+
+# Vector database (ChromaDB)
+backend/chroma_db/
+
+# Pytest cache and coverage
+backend/.pytest_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Frontend build
+frontend/dist/
+
+# Logs
+*.log
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
