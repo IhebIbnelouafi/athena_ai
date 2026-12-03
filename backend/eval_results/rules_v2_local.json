@@ -1,0 +1,242 @@
+{
+  "P01": {
+    "label": "phishing",
+    "score": 100,
+    "model": "v2-local-rules",
+    "seconds": 0.001217
+  },
+  "P02": {
+    "label": "safe",
+    "score": 2,
+    "model": "v2-local-rules",
+    "seconds": 0.000396
+  },
+  "P03": {
+    "label": "safe",
+    "score": 2,
+    "model": "v2-local-rules",
+    "seconds": 0.000493
+  },
+  "P04": {
+    "label": "suspicious",
+    "score": 33,
+    "model": "v2-local-rules",
+    "seconds": 0.000159
+  },
+  "P05": {
+    "label": "suspicious",
+    "score": 33,
+    "model": "v2-local-rules",
+    "seconds": 0.000116
+  },
+  "P06": {
+    "label": "suspicious",
+    "score": 62,
+    "model": "v2-local-rules",
+    "seconds": 0.000245
+  },
+  "P07": {
+    "label": "suspicious",
+    "score": 62,
+    "model": "v2-local-rules",
+    "seconds": 0.000354
+  },
+  "P08": {
+    "label": "safe",
+    "score": 15,
+    "model": "v2-local-rules",
+    "seconds": 0.000147
+  },
+  "P09": {
+    "label": "safe",
+    "score": 2,
+    "model": "v2-local-rules",
+    "seconds": 0.00013
+  },
+  "P10": {
+    "label": "suspicious",
+    "score": 68,
+    "model": "v2-local-rules",
+    "seconds": 0.000114
+  },
+  "P11": {
+    "label": "suspicious",
+    "score": 68,
+    "model": "v2-local-rules",
+    "seconds": 6.4e-05
+  },
+  "P12": {
+    "label": "phishing",
+    "score": 70,
+    "model": "v2-local-rules",
+    "seconds": 0.000144
+  },
+  "P13": {
+    "label": "suspicious",
+    "score": 33,
+    "model": "v2-local-rules",
+    "seconds": 0.000106
+  },
+  "P14": {
+    "label": "suspicious",
+    "score": 33,
+    "model": "v2-local-rules",
+    "seconds": 7.9e-05
+  },
+  "P15": {
+    "label": "suspicious",
+    "score": 62,
+    "model": "v2-local-rules",
+    "seconds": 0.000154
+  },
+  "P16": {
+    "label": "phishing",
+    "score": 100,
+    "model": "v2-local-rules",
+    "seconds": 0.002175
+  },
+  "P17": {
+    "label": "suspicious",
+    "score": 33,
+    "model": "v2-local-rules",
+    "seconds": 0.002166
+  },
+  "P18": {
+    "label": "suspicious",
+    "score": 47,
+    "model": "v2-local-rules",
+    "seconds": 0.001253
+  },
+  "P19": {
+    "label": "safe",
+    "score": 11,
+    "model": "v2-local-rules",
+    "seconds": 0.000978
+  },
+  "P20": {
+    "label": "safe",
+    "score": 2,
+    "model": "v2-local-rules",
+    "seconds": 0.000333
+  },
+  "L01": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 8e-05
+  },
+  "L02": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 0.000212
+  },
+  "L03": {
+    "label": "safe",
+    "score": 5,
+    "model": "v2-local-rules",
+    "seconds": 0.00022
+  },
+  "L04": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 0.000186
+  },
+  "L05": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 0.000334
+  },
+  "L06": {
+    "label": "safe",
+    "score": 5,
+    "model": "v2-local-rules",
+    "seconds": 9e-05
+  },
+  "L07": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 0.000119
+  },
+  "L08": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 8.3e-05
+  },
+  "L09": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 0.000188
+  },
+  "L10": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 6.8e-05
+  },
+  "L11": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 0.000187
+  },
+  "L12": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 9.4e-05
+  },
+  "L13": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 6.7e-05
+  },
+  "L14": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 0.000176
+  },
+  "L15": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 0.000303
+  },
+  "L16": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 0.000943
+  },
+  "L17": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 0.001411
+  },
+  "L18": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 0.000908
+  },
+  "L19": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 3.7e-05
+  },
+  "L20": {
+    "label": "safe",
+    "score": 2,
+    "model": "v2-local-rules",
+    "seconds": 0.000143
+  }
+}

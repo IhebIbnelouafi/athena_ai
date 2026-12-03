@@ -1,0 +1,7 @@
+backend/venv/
+__pycache__/
+.env
+node_modules/backend/athena.db
+backend/chroma_db/
+backend/.pytest_cache/
+frontend/dist/

@@ -1,0 +1,242 @@
+{
+ "P01": {
+  "label": "phishing",
+  "score": 75,
+  "model": "rules",
+  "seconds": 0.0
+ },
+ "P02": {
+  "label": "suspicious",
+  "score": 44,
+  "model": "llama3.2:3b",
+  "seconds": 7.5
+ },
+ "P03": {
+  "label": "suspicious",
+  "score": 44,
+  "model": "llama3.2:3b",
+  "seconds": 4.4
+ },
+ "P04": {
+  "label": "suspicious",
+  "score": 45,
+  "model": "llama3.2:3b",
+  "seconds": 3.3
+ },
+ "P05": {
+  "label": "suspicious",
+  "score": 45,
+  "model": "llama3.2:3b",
+  "seconds": 3.0
+ },
+ "P06": {
+  "label": "phishing",
+  "score": 75,
+  "model": "rules",
+  "seconds": 0.0
+ },
+ "P07": {
+  "label": "phishing",
+  "score": 75,
+  "model": "rules",
+  "seconds": 0.0
+ },
+ "P08": {
+  "label": "phishing",
+  "score": 75,
+  "model": "rules",
+  "seconds": 0.0
+ },
+ "P09": {
+  "label": "suspicious",
+  "score": 44,
+  "model": "llama3.2:3b",
+  "seconds": 3.9
+ },
+ "P10": {
+  "label": "phishing",
+  "score": 75,
+  "model": "rules",
+  "seconds": 0.0
+ },
+ "P11": {
+  "label": "phishing",
+  "score": 75,
+  "model": "rules",
+  "seconds": 0.0
+ },
+ "P12": {
+  "label": "phishing",
+  "score": 75,
+  "model": "rules",
+  "seconds": 0.0
+ },
+ "P13": {
+  "label": "suspicious",
+  "score": 45,
+  "model": "llama3.2:3b",
+  "seconds": 3.9
+ },
+ "P14": {
+  "label": "suspicious",
+  "score": 45,
+  "model": "llama3.2:3b",
+  "seconds": 3.4
+ },
+ "P15": {
+  "label": "phishing",
+  "score": 75,
+  "model": "rules",
+  "seconds": 0.0
+ },
+ "P16": {
+  "label": "phishing",
+  "score": 95,
+  "model": "rules",
+  "seconds": 0.0
+ },
+ "P17": {
+  "label": "phishing",
+  "score": 80,
+  "model": "rules",
+  "seconds": 0.0
+ },
+ "P18": {
+  "label": "phishing",
+  "score": 75,
+  "model": "rules",
+  "seconds": 0.0
+ },
+ "P19": {
+  "label": "suspicious",
+  "score": 44,
+  "model": "llama3.2:3b",
+  "seconds": 4.0
+ },
+ "P20": {
+  "label": "suspicious",
+  "score": 44,
+  "model": "llama3.2:3b",
+  "seconds": 4.2
+ },
+ "L01": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 2.8
+ },
+ "L02": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 2.7
+ },
+ "L03": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 3.0
+ },
+ "L04": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 2.7
+ },
+ "L05": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 3.2
+ },
+ "L06": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 3.1
+ },
+ "L07": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 2.8
+ },
+ "L08": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 3.3
+ },
+ "L09": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 2.6
+ },
+ "L10": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 3.2
+ },
+ "L11": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 2.6
+ },
+ "L12": {
+  "label": "suspicious",
+  "score": 44,
+  "model": "llama3.2:3b",
+  "seconds": 2.3
+ },
+ "L13": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 2.8
+ },
+ "L14": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 2.8
+ },
+ "L15": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 2.6
+ },
+ "L16": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 3.9
+ },
+ "L17": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 3.4
+ },
+ "L18": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 3.0
+ },
+ "L19": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 1.9
+ },
+ "L20": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 3.3
+ }
+}

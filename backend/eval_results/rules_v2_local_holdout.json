@@ -1,0 +1,74 @@
+{
+  "H01": {
+    "label": "suspicious",
+    "score": 35,
+    "model": "v2-local-rules",
+    "seconds": 0.000132
+  },
+  "H02": {
+    "label": "suspicious",
+    "score": 33,
+    "model": "v2-local-rules",
+    "seconds": 9.9e-05
+  },
+  "H03": {
+    "label": "suspicious",
+    "score": 38,
+    "model": "v2-local-rules",
+    "seconds": 0.000136
+  },
+  "H04": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 0.000277
+  },
+  "H05": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 0.000109
+  },
+  "H06": {
+    "label": "safe",
+    "score": 13,
+    "model": "v2-local-rules",
+    "seconds": 0.001507
+  },
+  "H07": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 0.000235
+  },
+  "H08": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 8e-05
+  },
+  "H09": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 7.8e-05
+  },
+  "H10": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 5.8e-05
+  },
+  "H11": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 0.001547
+  },
+  "H12": {
+    "label": "safe",
+    "score": 0,
+    "model": "v2-local-rules",
+    "seconds": 0.0001
+  }
+}

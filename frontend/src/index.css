@@ -1,0 +1,36 @@
+:root {
+  /* Colors */
+  --bg: #070707;                          /* page background: luxury black */
+  --surface: #0f0f10;                     /* cards and panels */
+  --surface-2: #161617;                   /* slightly lighter panels */
+  --border: rgba(255, 255, 255, 0.08);    /* very thin, subtle lines */
+  --gold: #c9a96a;                        /* main accent */
+  --gold-soft: rgba(201, 169, 106, 0.15); /* transparent gold for glows */
+  --text: #f2efe9;                        /* warm off-white, softer than pure white */
+  --text-muted: #8b8780;                  /* secondary text */
+
+  /* Fonts */
+  --font-display: 'Cormorant Garamond', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+/* Reset: remove the browser's default spacing so we control everything */
+* {
+  box-sizing: border-box; /* padding is included in an element's width */
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%; /* let the app fill the whole screen */
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-weight: 300;                  /* light weight looks more refined */
+  -webkit-font-smoothing: antialiased; /* smoother text on Mac */
+}:root{--bg:#080808;--surface:#111111;--surface-2:#191919;--border:#302b23;--gold:#c6a462;--gold-soft:rgba(198,164,98,.12);--text:#f1eee8;--text-muted:#b0aaa0;--font-display:Inter,system-ui,sans-serif;--font-body:Inter,system-ui,sans-serif}body{font-weight:400;line-height:1.55}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed}a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid #e3c98f;outline-offset:3px}[hidden]{display:none!important}html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

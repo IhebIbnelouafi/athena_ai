@@ -1,0 +1,74 @@
+{
+ "H01": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 5.6
+ },
+ "H02": {
+  "label": "phishing",
+  "score": 95,
+  "model": "llama3.2:3b",
+  "seconds": 5.9
+ },
+ "H03": {
+  "label": "suspicious",
+  "score": 45,
+  "model": "llama3.2:3b",
+  "seconds": 7.5
+ },
+ "H04": {
+  "label": "suspicious",
+  "score": 51,
+  "model": "llama3.2:3b",
+  "seconds": 12.8
+ },
+ "H05": {
+  "label": "phishing",
+  "score": 95,
+  "model": "llama3.2:3b",
+  "seconds": 20.0
+ },
+ "H06": {
+  "label": "suspicious",
+  "score": 51,
+  "model": "llama3.2:3b",
+  "seconds": 19.8
+ },
+ "H07": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 13.3
+ },
+ "H08": {
+  "label": "suspicious",
+  "score": 44,
+  "model": "llama3.2:3b",
+  "seconds": 18.0
+ },
+ "H09": {
+  "label": "suspicious",
+  "score": 44,
+  "model": "llama3.2:3b",
+  "seconds": 17.2
+ },
+ "H10": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 14.9
+ },
+ "H11": {
+  "label": "suspicious",
+  "score": 44,
+  "model": "llama3.2:3b",
+  "seconds": 10.5
+ },
+ "H12": {
+  "label": "safe",
+  "score": 0,
+  "model": "llama3.2:3b",
+  "seconds": 16.9
+ }
+}
